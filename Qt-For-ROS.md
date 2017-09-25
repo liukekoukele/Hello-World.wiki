@@ -2,9 +2,9 @@
 *  系统：Linux ubuntu 14.04 
 *  QT Create版本：2.5.2 QT opensource版本：4.8.5 or 4.8.6 下载地址：[点击进去](http://download.qt.io/archive/qt/)
 
-* >安装步骤
-0. cd到下载的源代码目录下，解压：tar zxvf qt-everywhere-opensource-src-4.8.4.tar.gz
-1. 进入解压后文件目录，执行配置：
+* 安装步骤
+1. cd到下载的源代码目录下，解压：tar zxvf qt-everywhere-opensource-src-4.8.4.tar.gz
+2. 进入解压后文件目录，执行配置：
   -- cd qt-everywhere-opensource-src-4.8.4/
   -- ./configure
  此时已经生成了Makefile 然后执行：make   -j4
