@@ -2,11 +2,8 @@
 
 ```
  Warning: error while crawling /home/liuzhenkun: boost::filesystem::status: Permission denied: "/home/liuzhenkun/.gvfs"
-```
 
- *解决办法：
-
-```
+解决办法：
 sudo umount /home/useraccount/.gvfs 
 rm -rf .gvfs
 ```
