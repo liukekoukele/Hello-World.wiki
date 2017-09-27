@@ -29,5 +29,32 @@ InitialPreference=9
 ### 使用QT 运行ROS
 1.  打开QT，使用'Open File or Project' 打开顶级目录或者你需要的包的目录下的'CMakeLists.txt',选择编译目录为对应的'build'目录，在参数行输入：“-DCMAKE_BUILD_TYPE=Debug” 执行[RunCmake]即可生成object.
 2. 如果打开的ROS包下有多个，可以在左侧的'Projects'中设置运行程序，也可以再次重新设置build目录
-
+*（按照本方法安装的Qt不能通过qtcreate去添加新文件）*
 详细可参看[IDES](http://wiki.ros.org/IDEs#QtCreator)
+
+#####apt-get 安装Qt for ROS插件版qt
+*注：本方法安装的Qt Create可以通过QT本身添加删除文件&运行 但是目前还没有找到Debug的方法，Debug时会提示“No executable specified.”*
+详情请参考[点击](https://github.com/ros-industrial/ros_qtc_plugin/wiki)
+1. 安装
+```
+sudo add-apt-repository ppa:levi-armstrong/qt-libraries-trusty
+sudo add-apt-repository ppa:levi-armstrong/ppa  
+sudo apt-get update && sudo apt-get install qt57creator
+sudo apt-get install qt57creator-plugin-ros
+```
+以上执行成功即可安装成功.使用windows或者左上角的search 在里面输入qt即可搜索到Qt 5.7  拖到桌面上，使用编辑器打开生成的qt57creator.desktop
+文件修改为如下
+```
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Exec=bash -i -c /opt/qt57/bin/qtcreator.sh %F
+Icon=QtProject-qtcreator
+Type=Application
+Terminal=false
+Name=Qt 5.7.1 Creator
+GenericName=Integrated Development Environment
+MimeType=text/x-c++src;text/x-c++hdr;text/x-xsrc;application/x-designer;application/vnd.nokia.qt.qmakeprofile;application/vnd.nokia.xml.qt.resource;
+Categories=Qt;Development;IDE;
+InitialPreference=9
+#主要时Exec行 加bash -i -c ××.sh %F
+```
