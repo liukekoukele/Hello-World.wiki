@@ -60,9 +60,20 @@ InitialPreference=9
 #主要时Exec行 加bash -i -c ××.sh %F
 ```
 2. 使用Qt Create进行ROS开发（*以find_object_2d为例*）
+
  1> 打开Qt Create 新建一个ROS workspace(由于这个带插件的Qt不能直接使用CMakelists.txt直接加载，旧版本可以，但是不能加文件)
  New Project->import Project->import ROS Workspace->输入名字和路径即可创建成功。
 创建成功后拷贝find_object_2d到src下，在QT可以动态识别 ，我们可以直接构建，运行.
+
+3. 快速创建一个带Qt GUI的ＲＯＳ包
+
+　ＲＯＳ提供了一个快速创建Ｑｔ　ＧＵＩ　的工具catkin_create_qt_pkg，我们只需要安装就可以像创建普通包一样去创建一个带ＧＵＩ的ＲＯＳ包
+```
+sudo apt-get install ros-indigo-qt-ros11
+source /opt/ros/indigo/setup.bash
+```
+
+
 
 
  
