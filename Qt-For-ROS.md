@@ -32,7 +32,7 @@ InitialPreference=9
 *（按照本方法安装的Qt不能通过qtcreate去添加新文件）*
 详细可参看[IDES](http://wiki.ros.org/IDEs#QtCreator)
 
-### apt-get 安装Qt for ROS插件版qt
+### apt-get 安装Qt for ROS插件版
 
 *注：本方法安装的Qt Create可以通过QT本身添加删除文件&运行 但是目前还没有找到Debug的方法，Debug时会提示“No executable specified.”*
 详情请参考[点击](https://github.com/ros-industrial/ros_qtc_plugin/wiki)
@@ -59,3 +59,10 @@ Categories=Qt;Development;IDE;
 InitialPreference=9
 #主要时Exec行 加bash -i -c ××.sh %F
 ```
+2. 使用Qt Create进行ROS开发（*以find_object_2d为例*）
+ 1> 打开Qt Create 新建一个ROS workspace(由于这个带插件的Qt不能直接使用CMakelists.txt直接加载，旧版本可以，但是不能加文件)
+ New Project->import Project->import ROS Workspace->输入名字和路径即可创建成功。
+创建成功后拷贝find_object_2d到src下，在QT可以动态识别 ，我们可以直接构建，运行.
+
+
+ 
