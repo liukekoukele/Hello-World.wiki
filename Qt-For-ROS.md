@@ -34,7 +34,6 @@ InitialPreference=9
 
 ### apt-get 安装Qt for ROS插件版
 
-*注：本方法安装的Qt Create可以通过QT本身添加删除文件&运行 但是目前还没有找到Debug的方法，Debug时会提示“No executable specified.”*
 详情请参考[点击](https://github.com/ros-industrial/ros_qtc_plugin/wiki)
 1. 安装
 ```
@@ -73,6 +72,12 @@ sudo apt-get install ros-indigo-qt-ros11
 source /opt/ros/indigo/setup.bash
 ```
 
+### 使用Ｑｔ Create进行ROS调试
+* 使用Qt Create对ROS进行调试时，需要注意一下两点：
+
+ 1> 不能直接使用Menu bar上的Debug按钮进行调试，要使用Debugs->Start Debugging->Attach to Unstarted Applishtion->选择要调试的ROS程序->Start Watching,然后Ctrl+R运行成功
+
+ 2> 打的断点不能马上识别，要等待大概2-5秒钟的时间才能识别.
 
 
 
