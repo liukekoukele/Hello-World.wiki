@@ -20,3 +20,8 @@ QObject::connect: Cannot queue arguments of type 'QList<RootNode>'
 #include <QMetaType>  
 qRegisterMetaType<cv::Mat>("cv::Mat");
 ```
+
+
+#####ubuntu一直循环在登录界面
+  问题：装NVIDIA驱动或者与其相关的库时，如果安装失败了，可能会导致NVIDIA驱动也损坏
+  解决：重新安装NVIDIA驱动即可
