@@ -19,6 +19,7 @@ QObject::connect: Cannot queue arguments of type 'QList<RootNode>'
 ```
 #include <QMetaType>  
 qRegisterMetaType<cv::Mat>("cv::Mat");
+//注册一下即可
 ```
 
 
