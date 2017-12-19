@@ -1,15 +1,15 @@
 ### blockly 文件属性
-blockly每个明明空间对应一个文件，如：Blockly.option对应core/option.js文件
+注：blockly每个明明空间对应一个文件，如：Blockly.option对应core/option.js文件
 
-core/option.js  原子文件，不依赖其他文件
-core/utils.js   依赖于Blockly.Touch   Goog.dom/events.BrowserFeature/math.Coordinate/userAgent
-core/touch.js   依赖 Goog.events/events.BrowserFeature/string
+1. core/option.js  原子文件，不依赖其他文件
+2. core/utils.js   依赖于Blockly.Touch   Goog.dom/events.BrowserFeature/math.Coordinate/userAgent
+3. core/touch.js   依赖 Goog.events/events.BrowserFeature/string
 
 
 ### 各文件功能
-core/option.js ：解析用户的配置选项
-core/utils.js  ：
-core/touch.js  ：处理整个blockly的触摸事件
+1. core/option.js ：解析用户的配置选项
+2. core/utils.js  ：
+3. core/touch.js  ：处理整个blockly的触摸事件
 
 
 ### 注意事项
