@@ -16,3 +16,4 @@
 1. 如果在HTML中调用外部js文件，没有写在函数中的语句，都会在引入这个js文件之后就被执行，而不需要去调用；
 2. window.addEventListener('load', Code.init);//会在页面加载的时候调用Code的init函数
 3. goog.inherits(obj1,obj2); 设置obj1继承obj2；
+4. 在js中 ‘！！’表示：如果值是false或者未定义都返回false  否则返回原值
