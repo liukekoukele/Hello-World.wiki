@@ -26,3 +26,12 @@ qRegisterMetaType<cv::Mat>("cv::Mat");
 ##### ubuntu一直循环在登录界面
   问题：装NVIDIA驱动或者与其相关的库时，如果安装失败了，可能会导致NVIDIA驱动也损坏
   解决：重新安装NVIDIA驱动即可
+##### Ubuntu无法挂载Windows10 硬盘的解决方法
+ ```
+Error mounting /dev/sda1 at /media/linuxidc/WIN7: Command-line `mount -t "ntfs" -o
+1. 在终端输入如下命令，查看分区挂载情况
+sudo fdisk -l 
+
+2. 修复挂载错误的相应的分区,如提示中的/dev/sda5，输入：
+sudo ntfsfix /dev/sda5
+```
