@@ -62,7 +62,8 @@ namespace cv
 namespace flann
 {
 
-using namespace cvflann; //cvflann命名空间内定义了：typedef std::map<std::string, any> IndexParams;
+using namespace cvflann; 
+//cvflann命名空间内定义了：typedef std::map<std::string, any> IndexParams;
 IndexParams::IndexParams()
 {
     //为params申请一个map
