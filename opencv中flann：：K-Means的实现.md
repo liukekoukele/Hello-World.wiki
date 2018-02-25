@@ -1,6 +1,6 @@
 ### opencv版本：2.4.13.5
 ### opencv中的目录分布
-    opencv中功能相关的都是在modules目录下的对应文件夹中，例如flann在flann目录下，
+  opencv中功能相关的都是在modules目录下的对应文件夹中，例如flann在flann目录下，
 该目录下有的include包含了头文件，src中包含了实现代码
 ### IndexParams源代码
 ```
