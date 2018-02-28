@@ -45,3 +45,10 @@ Cloning into 'runoob'...
 warning: You appear to have cloned an empty repository.
 Checking connectivity... done.
 ```
+
+## 可能出现的问题：
+1.  克隆失败：
+
+可能原因1：可能是子端的公钥在服务器端不对，检查一下。
+
+可能原因2：试一下ssh能不能登录到服务器端，如果不能，重新百度配一下.
